@@ -21,11 +21,12 @@ llm=HuggingFaceEndpoint()
 
 model=ChatHuggingFace(llm)
 parser1=StrOutputParser()
-parser2=PydanticOutputParser(pydantic_object=Review)
-
 
 class Review(BaseModel):
     sentiment: Literal['postive','negative']=Field(description='Give the sentiment of the feedback')
+
+parser2=PydanticOutputParser(pydantic_object=Review)
+
 
 prompt1=PromptTemplate(
     template='classify the sentiment of the following feedback into positive or negative \n{feedback} \n {format_instruction}',
