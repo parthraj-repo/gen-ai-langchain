@@ -10,7 +10,7 @@ Natural language processing allows computers to understand human language.
 splitter = CharacterTextSplitter(
     separator='',
     chunk_size=20,
-    chunk_overlap=50
+    chunk_overlap=0
 )
 
 result=splitter.split_text(text=text)
