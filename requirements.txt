@@ -21,6 +21,7 @@ google-generativeai
 langchain-huggingface
 transformers
 huggingface-hub
+sentence-transformers
 
 # Environment Variable Management
 python-dotenv
@@ -30,3 +31,9 @@ numpy
 scikit-learn
 
 streamlit
+
+# Database
+chromadb
+tiktoken
+pypdf
+langchain-chroma
